@@ -1,0 +1,201 @@
+annotation_number,profile_id,archetype,follower_count,following_count,posts_count,account_age_months,avg_likes,avg_comments,avg_views,engagement_rate,like_comment_ratio,follower_following_ratio,view_follower_ratio,growth_spike_score,audience_geo_mismatch,audience_real_ratio,comment_authenticity,fraud_risk_score,manual_label,annotation_reason
+1,BON-04247,bought_followers,1367482,51188,802,91,29282,291,2500738,2.16,100.4,26.7,1.83,0.578,0.532,0.352,0.687,47.52791911,Fraud,Abnormally high engagement relative to follower count
+2,BON-03892,bought_followers,1387358,12323,443,17,53310,833,4159331,3.9,64,112.6,3,0.494,0.726,0.451,0.664,46.71571433,Fraud,Unusual follower-to-following ratio
+3,BON-08328,bought_followers,1275192,25540,514,67,16071,143,3496940,1.27,112.3,49.9,2.74,0.755,0.601,0.558,0.517,44.77111014,Fraud,Suspicious engagement pattern
+4,BON-06487,click_farm_audience,1365296,41689,315,105,40336,814,2050826,3.01,49.5,32.7,1.5,0.609,0.425,0.355,0.567,42.4033347,Fraud,Unusually high likes compared with comments
+5,BON-03051,ai_persona,372302,65808,78,37,32113,349,761890,8.72,91.9,5.7,2.05,0.31,0.44,0.614,0.356,38.59238479,Fraud,Abnormal view-to-follower ratio
+6,BON-04126,bought_followers,1329113,20876,2109,117,70093,749,1820164,5.33,93.5,63.7,1.37,0.343,0.444,0.767,0.654,38.0109546,Fraud,Sudden or abnormal follower growth
+7,BON-02846,bought_followers,1186353,7440,577,47,48256,358,2216537,4.1,134.5,159.5,1.87,0.651,0.644,0.322,0.491,37.6929263,Fraud,Low audience authenticity indicators
+8,BON-09197,bought_followers,1162909,15434,1862,72,57121,872,3155040,4.99,65.5,75.3,2.71,0.402,0.322,0.742,0.605,36.14685414,Fraud,High audience geographic mismatch
+9,BON-05737,bought_followers,897847,6484,112,20,32321,229,2470130,3.63,140.6,138.5,2.75,0.686,0.547,0.593,0.446,35.18884743,Fraud,Low comment authenticity
+10,BON-06002,bought_followers,686911,23744,63,24,31943,458,2008818,4.72,69.7,28.9,2.92,0.722,0.582,0.657,0.396,34.57802912,Fraud,Multiple anomalous engagement indicators
+11,BON-04602,viral_legit,702043,16234,445,66,59515,1434,800927,8.68,41.5,43.2,1.14,0.641,0.172,0.896,0.713,34.33800354,Fraud,Multiple suspicious audience indicators
+12,BON-08223,bought_followers,1385708,16110,90,7,74515,844,1465249,5.44,88.3,86,1.06,0.346,0.341,0.738,0.73,34.07304709,Fraud,Combined engagement and audience anomalies
+13,BON-01232,bought_followers,1207301,14853,63,32,69980,721,2949263,5.86,96.9,81.3,2.44,0.497,0.354,0.727,0.792,33.14127515,Fraud,Abnormally high engagement relative to follower count
+14,BON-05831,click_farm_audience,718991,11843,1044,63,44008,533,1932362,6.2,82.5,60.7,2.69,0.639,0.756,0.36,0.446,32.50237819,Fraud,Unusual follower-to-following ratio
+15,BON-08659,viral_legit,618976,28134,133,105,51467,506,946242,8.4,101.7,22,1.53,0.872,0.184,0.716,0.837,32.40817015,Fraud,Suspicious engagement pattern
+16,BON-01459,bought_followers,891385,13279,2920,70,45123,394,1877378,5.11,114.4,67.1,2.11,0.307,0.328,0.722,0.73,32.38250714,Fraud,Unusually high likes compared with comments
+17,BON-08081,ai_persona,507012,11532,101,6,36165,321,1379654,7.2,112.6,44,2.72,0.385,0.4,0.419,0.348,31.39546038,Fraud,Abnormal view-to-follower ratio
+18,BON-05363,viral_legit,486818,12711,328,107,52803,986,152810,11.05,53.5,38.3,0.31,0.607,0.293,0.708,0.835,30.76591002,Fraud,Sudden or abnormal follower growth
+19,BON-05707,click_farm_audience,987163,24837,122,6,33950,658,2114129,3.51,51.5,39.7,2.14,0.244,0.438,0.63,0.645,30.75694375,Fraud,Low audience authenticity indicators
+20,BON-05083,bought_engagement,210429,13503,170,71,27160,113,595521,12.96,240,15.6,2.83,0.287,0.454,0.696,0.504,30.29281967,Fraud,High audience geographic mismatch
+21,BON-01098,viral_legit,571011,15738,84,61,38737,684,168444,6.9,56.6,36.3,0.29,0.862,0.116,0.735,0.825,29.63014307,Fraud,Low comment authenticity
+22,BON-03786,click_farm_audience,239848,5530,1586,110,12223,186,540414,5.17,65.5,43.4,2.25,0.664,0.856,0.478,0.354,29.35715898,Fraud,Multiple anomalous engagement indicators
+23,BON-05813,viral_legit,264726,9172,2984,7,19083,199,131466,7.28,95.7,28.9,0.5,0.65,0.304,0.809,0.523,28.2302154,Fraud,Multiple suspicious audience indicators
+24,BON-00081,authentic_organic,191719,17869,904,67,7989,160,46788,4.25,49.8,10.7,0.24,0.157,0.091,0.733,0.931,28.12420157,Fraud,Combined engagement and audience anomalies
+25,BON-00101,authentic_organic,125800,9933,2466,62,10136,250,288580,8.26,40.5,12.7,2.29,0.289,0.281,0.934,0.775,26.42009469,Fraud,Abnormally high engagement relative to follower count
+26,BON-00758,click_farm_audience,1019674,16174,146,11,57188,621,734799,5.67,92,63,0.72,0.301,0.342,0.649,0.682,25.74922458,Fraud,Unusual follower-to-following ratio
+27,BON-06389,authentic_organic,108700,14135,79,99,8129,144,313495,7.61,56.4,7.7,2.88,0.118,0.116,0.87,0.916,25.34675567,Fraud,Suspicious engagement pattern
+28,BON-06118,ai_persona,740784,16314,46,51,36894,430,1552592,5.04,85.6,45.4,2.1,0.478,0.47,0.825,0.332,25.2773077,Fraud,Unusually high likes compared with comments
+29,BON-00104,click_farm_audience,76515,636,1282,87,4033,114,221048,5.42,35.3,120.3,2.89,0.492,0.564,0.383,0.355,24.98803875,Fraud,Abnormal view-to-follower ratio
+30,BON-01794,click_farm_audience,477313,7498,423,116,21124,473,953012,4.52,44.6,63.7,2,0.514,0.749,0.441,0.522,24.80211198,Fraud,Sudden or abnormal follower growth
+31,BON-05614,ai_persona,553917,6713,1314,39,16959,380,1387766,3.13,44.6,82.5,2.51,0.521,0.584,0.69,0.498,24.78005685,Fraud,Low audience authenticity indicators
+32,BON-04906,click_farm_audience,875395,15479,54,92,35699,533,2366616,4.14,66.9,56.6,2.7,0.433,0.452,0.618,0.723,24.38185924,Fraud,High audience geographic mismatch
+33,BON-04402,viral_legit,557285,13977,515,6,45403,533,820908,8.24,85,39.9,1.47,0.609,0.15,0.8,0.893,24.25754001,Fraud,Low comment authenticity
+34,BON-07552,bought_followers,159227,1408,106,114,2465,20,373565,1.56,117.6,113.1,2.35,0.647,0.335,0.312,0.726,23.28899629,Fraud,Multiple anomalous engagement indicators
+35,BON-04404,bought_engagement,343402,10842,70,51,43030,233,819803,12.6,184.1,31.7,2.39,0.344,0.356,0.716,0.573,23.1568696,Fraud,Multiple suspicious audience indicators
+36,BON-03363,bought_followers,508265,5279,184,10,13032,104,984389,2.58,124.3,96.3,1.94,0.659,0.693,0.571,0.449,22.99250305,Fraud,Combined engagement and audience anomalies
+37,BON-09250,bought_followers,562959,9308,1335,83,30652,526,279108,5.54,58.2,60.5,0.5,0.633,0.483,0.42,0.475,22.96278511,Fraud,Abnormally high engagement relative to follower count
+38,BON-05633,viral_legit,734938,15024,885,17,35285,445,308420,4.86,79.2,48.9,0.42,0.686,0.328,0.575,0.586,22.31360877,Fraud,Unusual follower-to-following ratio
+39,BON-05876,bought_followers,139279,812,658,92,4553,56,380036,3.31,80.9,171.5,2.73,0.379,0.451,0.273,0.695,22.17174468,Fraud,Suspicious engagement pattern
+40,BON-03609,bought_engagement,106851,2199,310,24,19234,108,292372,18.1,176.7,48.6,2.74,0.439,0.199,0.746,0.486,22.11880169,Fraud,Unusually high likes compared with comments
+41,BON-06052,click_farm_audience,89846,1409,210,22,2971,45,18925,3.36,65.2,63.8,0.21,0.638,0.495,0.297,0.29,21.63980648,Fraud,Abnormal view-to-follower ratio
+42,BON-04484,viral_legit,266521,6217,175,114,21610,236,771268,8.2,91.3,42.9,2.89,0.86,0.321,0.79,0.837,21.11490844,Fraud,Sudden or abnormal follower growth
+43,BON-03444,click_farm_audience,418818,5949,514,60,6218,81,419602,1.5,76.6,70.4,1,0.794,0.669,0.331,0.592,20.46155486,Fraud,Low audience authenticity indicators
+44,BON-08537,click_farm_audience,434172,4254,120,117,27700,326,507325,6.46,84.9,102.1,1.17,0.334,0.602,0.629,0.548,20.38430292,Fraud,High audience geographic mismatch
+45,BON-04388,ai_persona,193068,4562,1671,29,6888,120,170763,3.63,57.2,42.3,0.88,0.673,0.344,0.437,0.397,20.25698535,Fraud,Low comment authenticity
+46,BON-02887,bought_engagement,69345,989,1938,83,5596,32,186271,8.12,173.3,70.1,2.69,0.383,0.293,0.686,0.351,20.22479762,Fraud,Multiple anomalous engagement indicators
+47,BON-09408,bought_engagement,28380,625,426,44,5406,27,68735,19.15,197.9,45.4,2.42,0.252,0.269,0.73,0.592,20.22407929,Genuine,Engagement is consistent with follower count
+48,BON-02742,ai_persona,456304,10003,246,101,34380,609,268864,7.67,56.4,45.6,0.59,0.489,0.202,0.785,0.542,19.68186371,Genuine,Normal follower-to-following ratio
+49,BON-04333,bought_engagement,67132,1526,86,85,5025,21,189738,7.52,231,44,2.83,0.534,0.195,0.545,0.535,19.41214851,Genuine,Engagement pattern appears authentic
+50,BON-07991,click_farm_audience,187704,3375,133,21,7115,169,309520,3.88,41.9,55.6,1.65,0.606,0.699,0.505,0.329,19.14517127,Genuine,Like-to-comment ratio appears normal
+51,BON-06443,viral_legit,168678,14470,404,73,13759,108,37289,8.22,127,11.7,0.22,0.679,0.221,0.679,0.61,18.9029165,Genuine,View-to-follower ratio is within a reasonable range
+52,BON-01659,bought_followers,687388,11286,327,112,25058,404,168344,3.7,61.9,60.9,0.24,0.438,0.283,0.724,0.729,18.8985651,Genuine,No abnormal follower growth detected
+53,BON-09532,bought_engagement,30257,439,1117,17,2867,24,85771,9.56,115,68.9,2.83,0.563,0.403,0.649,0.347,18.66144909,Genuine,High audience authenticity indicators
+54,BON-08276,bought_followers,178007,1675,2433,48,8619,170,187248,4.94,50.6,106.3,1.05,0.705,0.463,0.526,0.533,18.47086377,Genuine,Low audience geographic mismatch
+55,BON-04249,click_farm_audience,365831,5338,292,48,21431,388,528963,5.96,55.1,68.5,1.45,0.524,0.644,0.271,0.457,18.44311089,Genuine,Comment activity appears authentic
+56,BON-00736,viral_legit,464136,6297,519,75,34638,333,1384693,7.53,103.9,73.7,2.98,0.612,0.334,0.625,0.741,18.16066739,Genuine,No significant anomalous indicators
+57,BON-08280,viral_legit,108043,2173,680,72,14868,168,33295,13.92,88,49.7,0.31,0.416,0.285,0.82,0.44,18.12916774,Genuine,Multiple metrics show normal behavior
+58,BON-06757,ai_persona,381223,16133,404,83,23314,320,368626,6.2,72.7,23.6,0.97,0.275,0.512,0.718,0.476,17.50147376,Genuine,Overall engagement and audience metrics appear consistent
+59,BON-00215,bought_engagement,253962,5447,1604,15,24632,276,504469,9.81,89,46.6,1.99,0.195,0.296,0.761,0.666,17.42533765,Genuine,Engagement is consistent with follower count
+60,BON-02638,micro_real,4648,727,205,8,392,16,11898,8.79,24.5,6.4,2.56,0.253,0.336,0.866,0.725,17.41588868,Genuine,Normal follower-to-following ratio
+61,BON-02095,lightly_boosted,54754,1280,1805,8,2832,40,118886,5.25,69.6,42.8,2.17,0.421,0.492,0.444,0.492,17.36185847,Genuine,Engagement pattern appears authentic
+62,BON-06954,engagement_pod,60442,1446,676,117,5164,163,55986,8.81,31.5,41.8,0.93,0.168,0.171,0.817,0.52,17.11308969,Genuine,Like-to-comment ratio appears normal
+63,BON-04630,click_farm_audience,47604,657,260,27,599,6,115567,1.27,98.6,72.5,2.43,0.555,0.611,0.629,0.334,16.79479358,Genuine,View-to-follower ratio is within a reasonable range
+64,BON-02708,bought_engagement,216818,5561,1134,8,23962,181,496398,11.14,132,39,2.29,0.424,0.301,0.798,0.599,16.72672001,Genuine,No abnormal follower growth detected
+65,BON-03887,engagement_pod,18219,6745,497,90,690,10,25780,3.85,63.3,2.7,1.42,0.496,0.328,0.843,0.486,16.6895944,Genuine,High audience authenticity indicators
+66,BON-02165,micro_real,14134,507,105,66,1911,47,39953,13.86,40.4,27.9,2.83,0.308,0.265,0.966,0.813,16.48311389,Genuine,Low audience geographic mismatch
+67,BON-00321,bought_followers,99358,824,368,23,2130,18,118503,2.16,116,120.6,1.19,0.661,0.447,0.429,0.413,16.23764755,Genuine,Comment activity appears authentic
+68,BON-01798,click_farm_audience,154280,1606,71,93,1729,23,402152,1.14,74.7,96.1,2.61,0.608,0.609,0.451,0.559,16.19129653,Genuine,No significant anomalous indicators
+69,BON-05598,ai_persona,725992,11460,477,81,19018,216,1127913,2.65,87.7,63.4,1.55,0.482,0.405,0.592,0.515,16.1194358,Genuine,Multiple metrics show normal behavior
+70,BON-01536,bought_engagement,21618,536,66,45,1097,7,17558,5.11,154.1,40.3,0.81,0.586,0.263,0.616,0.248,16.08641363,Genuine,Overall engagement and audience metrics appear consistent
+71,BON-06203,ai_persona,29684,1911,1502,42,2140,34,72740,7.33,61.9,15.5,2.45,0.323,0.543,0.599,0.664,15.82178828,Genuine,Engagement is consistent with follower count
+72,BON-01488,bought_followers,190026,2057,72,6,6662,56,316618,3.54,119,92.4,1.67,0.501,0.453,0.383,0.451,15.81098983,Genuine,Normal follower-to-following ratio
+73,BON-04536,micro_real,1066,44,902,109,116,1,3188,11,94.5,24.2,2.99,0.205,0.174,0.765,0.768,15.69942664,Genuine,Engagement pattern appears authentic
+74,BON-01958,viral_legit,183834,3908,1821,115,19140,214,414028,10.53,89.4,47,2.25,0.505,0.241,0.635,0.569,15.68437216,Genuine,Like-to-comment ratio appears normal
+75,BON-03571,click_farm_audience,268953,8378,746,106,3598,51,286586,1.36,69.4,32.1,1.07,0.424,0.55,0.621,0.493,15.59677608,Genuine,View-to-follower ratio is within a reasonable range
+76,BON-08791,bought_engagement,31431,960,101,50,1787,8,53507,5.71,202.6,32.7,1.7,0.299,0.291,0.786,0.33,15.58491208,Genuine,No abnormal follower growth detected
+77,BON-07333,ai_persona,123208,3613,741,47,7264,130,353407,6,55.8,34.1,2.87,0.446,0.482,0.474,0.357,15.51711172,Genuine,High audience authenticity indicators
+78,BON-02581,bought_engagement,81061,2087,554,40,8248,47,84549,10.23,173,38.8,1.04,0.512,0.321,0.792,0.277,15.37573914,Genuine,Low audience geographic mismatch
+79,BON-02153,micro_real,3484,172,2153,31,389,5,2477,11.33,72.7,20.3,0.71,0.268,0.114,0.871,0.782,15.15993987,Genuine,Comment activity appears authentic
+80,BON-09810,authentic_organic,203085,3032,1126,102,15103,186,336887,7.53,80.8,67,1.66,0.241,0.13,0.929,0.778,15.12056561,Genuine,No significant anomalous indicators
+81,BON-04760,bought_followers,228390,3085,481,49,11218,161,597365,4.98,69.3,74,2.62,0.764,0.628,0.495,0.661,15.04724249,Genuine,Multiple metrics show normal behavior
+82,BON-07359,click_farm_audience,49165,842,48,98,1351,20,37366,2.79,65.9,58.4,0.76,0.77,0.664,0.64,0.417,14.96229016,Genuine,Overall engagement and audience metrics appear consistent
+83,BON-09139,viral_legit,350979,7479,395,34,22183,175,200780,6.37,126.4,46.9,0.57,0.682,0.188,0.862,0.76,14.9618187,Genuine,Engagement is consistent with follower count
+84,BON-09496,engagement_pod,98298,3474,1073,21,7724,177,31326,8.04,43.5,28.3,0.32,0.303,0.096,0.788,0.592,14.79914556,Genuine,Normal follower-to-following ratio
+85,BON-00439,ai_persona,68327,1098,2626,63,2895,36,51667,4.29,78.8,62.2,0.76,0.239,0.173,0.89,0.58,14.7131958,Genuine,Engagement pattern appears authentic
+86,BON-02590,ai_persona,66729,4283,76,85,5058,76,78949,7.7,66.4,15.6,1.18,0.678,0.592,0.574,0.395,14.55945693,Genuine,Like-to-comment ratio appears normal
+87,BON-02808,click_farm_audience,45505,654,59,74,2050,22,11316,4.55,91.9,69.6,0.25,0.514,0.655,0.331,0.451,14.54237353,Genuine,View-to-follower ratio is within a reasonable range
+88,BON-05066,viral_legit,69777,972,1354,49,4434,30,27970,6.4,147.6,71.8,0.4,0.549,0.242,0.704,0.558,14.51567716,Genuine,No abnormal follower growth detected
+89,BON-01946,viral_legit,73670,3625,652,97,6267,53,51231,8.58,116.5,20.3,0.7,0.674,0.334,0.804,0.844,14.19496037,Genuine,High audience authenticity indicators
+90,BON-03150,authentic_organic,61171,3218,2672,22,3797,77,34952,6.33,49,19,0.57,0.323,0.209,0.836,0.669,14.15724152,Genuine,Low audience geographic mismatch
+91,BON-08731,click_farm_audience,447631,7707,904,38,11606,168,457786,2.63,68.9,58.1,1.02,0.481,0.546,0.532,0.463,14.05434956,Genuine,Comment activity appears authentic
+92,BON-06065,bought_followers,330287,10656,40,77,10904,109,925900,3.33,99.8,31,2.8,0.409,0.248,0.754,0.766,14.0512074,Genuine,No significant anomalous indicators
+93,BON-09598,authentic_organic,144098,4600,1531,117,7900,139,118555,5.58,56.8,31.3,0.82,0.329,0.155,0.904,0.75,13.9764941,Genuine,Multiple metrics show normal behavior
+94,BON-06157,engagement_pod,23438,424,2908,27,1677,20,61726,7.25,81.5,55.3,2.63,0.24,0.262,0.838,0.695,13.93791301,Genuine,Overall engagement and audience metrics appear consistent
+95,BON-05260,click_farm_audience,141423,2255,337,21,8773,126,94140,6.29,69.6,62.7,0.67,0.503,0.737,0.477,0.53,13.81104624,Genuine,Engagement is consistent with follower count
+96,BON-09418,engagement_pod,29482,668,2021,99,2052,64,11464,7.18,31.9,44.1,0.39,0.247,0.236,0.748,0.575,13.73921694,Genuine,Normal follower-to-following ratio
+97,BON-09451,lightly_boosted,195267,11295,162,109,9711,70,388236,5.01,138.4,17.3,1.99,0.523,0.27,0.555,0.654,13.46335573,Genuine,Engagement pattern appears authentic
+98,BON-09904,viral_legit,51097,1111,102,40,5466,46,84200,10.79,117.1,46,1.65,0.761,0.127,0.687,0.808,13.40995661,Genuine,Like-to-comment ratio appears normal
+99,BON-04515,lightly_boosted,110225,2412,78,104,7577,61,318593,6.93,124,45.7,2.89,0.584,0.322,0.657,0.868,13.31124493,Genuine,View-to-follower ratio is within a reasonable range
+100,BON-08769,lightly_boosted,212192,4887,150,119,17375,282,498813,8.32,61.6,43.4,2.35,0.598,0.395,0.556,0.639,13.03276018,Genuine,No abnormal follower growth detected
+101,BON-00289,viral_legit,199963,4100,178,102,12246,237,61876,6.24,51.6,48.8,0.31,0.752,0.305,0.742,0.758,12.95221412,Genuine,High audience authenticity indicators
+102,BON-02645,bought_followers,215007,2670,341,95,8066,76,615137,3.79,106,80.5,2.86,0.698,0.374,0.591,0.528,12.95091901,Genuine,Low audience geographic mismatch
+103,BON-08768,micro_real,23918,2249,152,26,1629,19,12536,6.89,81.5,10.6,0.52,0.303,0.156,0.702,0.897,12.89105145,Genuine,Comment activity appears authentic
+104,BON-01744,click_farm_audience,57935,1071,40,97,3215,33,34657,5.61,96.4,54.1,0.6,0.706,0.59,0.542,0.386,12.74398256,Genuine,No significant anomalous indicators
+105,BON-04338,ai_persona,16761,378,782,38,1059,10,21423,6.38,103.5,44.3,1.28,0.674,0.685,0.679,0.496,12.7360406,Genuine,Multiple metrics show normal behavior
+106,BON-04417,bought_engagement,63694,1078,1115,97,4013,29,174767,6.35,137.5,59.1,2.74,0.259,0.284,0.67,0.554,12.71085197,Genuine,Overall engagement and audience metrics appear consistent
+107,BON-09010,engagement_pod,28888,577,215,74,3113,99,48789,11.12,31.3,50.1,1.69,0.366,0.224,0.696,0.414,12.70448749,Genuine,Engagement is consistent with follower count
+108,BON-06335,viral_legit,188917,2637,83,42,10523,111,378142,5.63,94.5,71.6,2,0.869,0.232,0.788,0.782,12.5443775,Genuine,Normal follower-to-following ratio
+109,BON-07741,micro_real,8336,357,198,26,472,10,21301,5.79,44.3,23.4,2.56,0.356,0.172,0.92,0.894,12.46560747,Genuine,Engagement pattern appears authentic
+110,BON-09101,authentic_organic,180819,7419,187,100,9593,216,463590,5.43,44.3,24.4,2.56,0.17,0.183,0.815,0.745,12.37992098,Genuine,Like-to-comment ratio appears normal
+111,BON-00899,ai_persona,15924,401,161,74,554,5,17606,3.52,95.2,39.7,1.11,0.632,0.601,0.409,0.579,12.227273,Genuine,View-to-follower ratio is within a reasonable range
+112,BON-08146,bought_followers,689554,10741,166,62,33992,453,769684,5,75,64.2,1.12,0.482,0.358,0.618,0.702,12.21956688,Genuine,No abnormal follower growth detected
+113,BON-01108,lightly_boosted,202841,3749,73,95,22900,173,478335,11.38,132,54.1,2.36,0.398,0.346,0.658,0.526,12.01938609,Genuine,High audience authenticity indicators
+114,BON-08677,viral_legit,236243,3737,113,103,9983,122,656195,4.28,81.2,63.2,2.78,0.532,0.509,0.517,0.71,11.9527635,Genuine,Low audience geographic mismatch
+115,BON-07498,click_farm_audience,388591,4705,491,51,23039,308,984359,6.01,74.7,82.6,2.53,0.231,0.305,0.672,0.71,11.90148677,Genuine,Comment activity appears authentic
+116,BON-02685,viral_legit,206051,5432,85,66,6805,81,315344,3.34,83.4,37.9,1.53,0.681,0.128,0.865,0.851,11.88443237,Genuine,No significant anomalous indicators
+117,BON-09893,bought_engagement,198122,4467,1783,36,11866,137,588978,6.06,86.5,44.4,2.97,0.392,0.325,0.789,0.69,11.76139775,Genuine,Multiple metrics show normal behavior
+118,BON-05730,viral_legit,331720,9162,220,106,29942,393,767897,9.15,76.1,36.2,2.31,0.454,0.374,0.805,0.663,11.70086798,Genuine,Overall engagement and audience metrics appear consistent
+119,BON-08645,lightly_boosted,29523,951,1070,75,1172,12,24486,4.01,92.5,31,0.83,0.527,0.148,0.601,0.825,11.70034648,Genuine,Engagement is consistent with follower count
+120,BON-00015,engagement_pod,5006,181,297,56,521,13,5022,10.7,38.6,27.7,1,0.181,0.348,0.894,0.564,11.69179707,Genuine,Normal follower-to-following ratio
+121,BON-00305,authentic_organic,334478,9046,74,65,21656,230,914652,6.54,94.1,37,2.73,0.414,0.2,0.85,0.715,11.27232216,Genuine,Engagement pattern appears authentic
+122,BON-07967,engagement_pod,28352,938,2110,95,1239,25,66569,4.46,48.3,30.2,2.35,0.235,0.232,0.872,0.665,10.98689966,Genuine,Like-to-comment ratio appears normal
+123,BON-04540,authentic_organic,379169,6667,465,41,10000,204,454129,2.69,48.9,56.9,1.2,0.503,0.463,0.646,0.549,10.93168946,Genuine,View-to-follower ratio is within a reasonable range
+124,BON-09031,micro_real,2055,68,170,62,137,1,5495,6.79,81.3,30.2,2.67,0.052,0.315,0.78,0.765,10.71462998,Genuine,No abnormal follower growth detected
+125,BON-01254,click_farm_audience,432790,10644,865,71,17349,276,332960,4.07,62.7,40.7,0.77,0.396,0.4,0.722,0.774,10.66278807,Genuine,High audience authenticity indicators
+126,BON-02060,click_farm_audience,220630,4556,56,74,7562,69,499201,3.46,109.5,48.4,2.26,0.537,0.616,0.51,0.505,10.58150436,Genuine,Low audience geographic mismatch
+127,BON-02359,authentic_organic,43798,1374,1304,11,1948,39,106285,4.54,49,31.9,2.43,0.324,0.207,0.858,0.791,10.48667525,Genuine,Comment activity appears authentic
+128,BON-09764,authentic_organic,129096,9040,566,28,5799,85,227772,4.56,67.6,14.3,1.76,0.223,0.211,0.856,0.74,10.48046509,Genuine,No significant anomalous indicators
+129,BON-01261,bought_followers,124388,1418,126,58,3368,43,100510,2.74,77.4,87.7,0.81,0.605,0.369,0.439,0.451,10.47127502,Genuine,Multiple metrics show normal behavior
+130,BON-03195,authentic_organic,232912,3093,141,75,3794,37,511220,1.64,102.5,75.3,2.19,0.384,0.422,0.648,0.514,10.3167981,Genuine,Overall engagement and audience metrics appear consistent
+131,BON-09005,viral_legit,70291,1424,297,41,5698,158,143512,8.33,36,49.4,2.04,0.561,0.23,0.892,0.738,10.24562503,Genuine,Engagement is consistent with follower count
+132,BON-08164,lightly_boosted,76160,1150,1407,86,4875,48,193802,6.47,100,66.2,2.54,0.584,0.401,0.677,0.803,10.22115888,Genuine,Normal follower-to-following ratio
+133,BON-09930,micro_real,2543,88,72,65,234,3,5257,9.34,73.3,28.9,2.07,0.106,0.328,0.914,0.724,10.21793152,Genuine,Engagement pattern appears authentic
+134,BON-04276,engagement_pod,5600,95,240,34,510,6,8405,9.23,83.1,58.9,1.5,0.264,0.293,0.935,0.528,10.17302341,Genuine,Like-to-comment ratio appears normal
+135,BON-01672,viral_legit,249650,5485,156,23,23298,328,533551,9.46,71,45.5,2.14,0.483,0.175,0.758,0.688,10.14010854,Genuine,View-to-follower ratio is within a reasonable range
+136,BON-01147,lightly_boosted,63777,927,1270,92,2544,20,45168,4.02,123.9,68.8,0.71,0.542,0.29,0.592,0.724,10.10853625,Genuine,No abnormal follower growth detected
+137,BON-01512,authentic_organic,32302,664,946,41,1936,35,35870,6.1,54.9,48.6,1.11,0.118,0.18,0.912,0.781,10.09288678,Genuine,High audience authenticity indicators
+138,BON-08905,lightly_boosted,63743,2131,1410,114,1941,20,107479,3.08,96.5,29.9,1.69,0.429,0.268,0.568,0.561,9.92210251,Genuine,Low audience geographic mismatch
+139,BON-09263,lightly_boosted,73885,1422,1323,72,2097,21,83331,2.87,98.4,52,1.13,0.35,0.369,0.485,0.56,9.7908084,Genuine,Comment activity appears authentic
+140,BON-00350,engagement_pod,111472,1735,1240,53,3747,68,87207,3.42,54.5,64.2,0.78,0.31,0.09,0.8,0.764,9.663624302,Genuine,No significant anomalous indicators
+141,BON-08119,lightly_boosted,130295,2472,112,10,7807,83,56316,6.06,93.7,52.7,0.43,0.533,0.31,0.635,0.78,9.652225486,Genuine,Multiple metrics show normal behavior
+142,BON-09771,micro_real,7352,180,575,96,584,3,13286,8,158.1,40.8,1.81,0.355,0.309,0.645,0.659,9.574041183,Genuine,Overall engagement and audience metrics appear consistent
+143,BON-08694,lightly_boosted,203900,13153,99,52,12839,134,481199,6.36,95.7,15.5,2.36,0.279,0.235,0.729,0.763,9.562987274,Genuine,Engagement is consistent with follower count
+144,BON-03534,engagement_pod,23589,1172,71,91,1384,46,44665,6.07,29.7,20.1,1.89,0.306,0.273,0.831,0.509,9.398096984,Genuine,Normal follower-to-following ratio
+145,BON-06960,lightly_boosted,24730,1395,785,36,1142,11,13841,4.67,99.7,17.7,0.56,0.591,0.393,0.6,0.58,9.280161268,Genuine,Engagement pattern appears authentic
+146,BON-01193,engagement_pod,9770,301,1268,21,478,9,22361,4.99,50,32.5,2.29,0.241,0.166,0.776,0.763,8.833707436,Genuine,Like-to-comment ratio appears normal
+147,BON-08208,micro_real,5368,295,168,21,405,5,10310,7.66,73.2,18.2,1.92,0.304,0.154,0.709,0.876,8.791408526,Genuine,View-to-follower ratio is within a reasonable range
+148,BON-02446,engagement_pod,64559,3154,45,67,6633,91,57389,10.42,72.5,20.5,0.89,0.344,0.345,0.8,0.506,8.694851889,Genuine,No abnormal follower growth detected
+149,BON-06772,bought_followers,51826,583,53,20,2231,29,121064,4.36,76.7,88.9,2.34,0.455,0.507,0.6,0.711,8.6903785,Genuine,High audience authenticity indicators
+150,BON-03388,lightly_boosted,39220,1883,479,32,1653,20,99551,4.27,82.5,20.8,2.54,0.417,0.28,0.581,0.815,8.680674039,Genuine,Low audience geographic mismatch
+151,BON-09279,micro_real,3961,119,200,28,545,8,8115,14,61.4,33.3,2.05,0.232,0.198,0.844,0.677,8.65232858,Genuine,Comment activity appears authentic
+152,BON-05096,authentic_organic,97295,2624,420,57,5083,46,117567,5.27,109.4,37.1,1.21,0.134,0.269,0.801,0.886,8.637456025,Genuine,No significant anomalous indicators
+153,BON-03108,lightly_boosted,30085,613,216,32,817,9,74408,2.75,89.7,49.1,2.47,0.571,0.161,0.615,0.723,8.534893604,Genuine,Multiple metrics show normal behavior
+154,BON-02671,lightly_boosted,33667,2350,44,88,2565,39,99992,7.74,64.7,14.3,2.97,0.446,0.295,0.67,0.57,8.438441842,Genuine,Overall engagement and audience metrics appear consistent
+155,BON-02019,click_farm_audience,204790,2759,223,99,10275,198,504143,5.11,51.8,74.2,2.46,0.386,0.364,0.565,0.697,8.420139143,Genuine,Engagement is consistent with follower count
+156,BON-01011,ai_persona,13493,444,148,55,449,4,23900,3.37,99.8,30.4,1.77,0.408,0.324,0.453,0.546,8.402536056,Genuine,Normal follower-to-following ratio
+157,BON-01500,micro_real,1002,30,44,36,115,1,612,11.64,76.6,33.4,0.61,0.204,0.279,0.709,0.738,8.019253516,Genuine,Engagement pattern appears authentic
+158,BON-00347,engagement_pod,71510,1353,1970,109,5421,82,115929,7.7,66,52.9,1.62,0.379,0.275,0.865,0.623,7.945044554,Genuine,Like-to-comment ratio appears normal
+159,BON-02911,viral_legit,83887,1125,171,49,3785,68,134835,4.59,55,74.6,1.61,0.602,0.125,0.683,0.677,7.942241234,Genuine,View-to-follower ratio is within a reasonable range
+160,BON-07754,micro_real,2947,71,1690,63,164,3,4450,5.71,48.4,41.5,1.51,0.288,0.361,0.676,0.679,7.893970891,Genuine,No abnormal follower growth detected
+161,BON-03166,authentic_organic,115270,3793,71,37,3491,51,202099,3.07,68.2,30.4,1.75,0.237,0.328,0.856,0.739,7.814498216,Genuine,High audience authenticity indicators
+162,BON-06985,authentic_organic,46309,1328,403,104,2743,35,122512,6,78,34.9,2.65,0.342,0.074,0.697,0.711,7.561808015,Genuine,Low audience geographic mismatch
+163,BON-08609,micro_real,9007,181,737,58,945,12,6972,10.63,78.1,49.8,0.77,0.335,0.216,0.879,0.842,7.520826438,Genuine,Comment activity appears authentic
+164,BON-07319,authentic_organic,164685,3251,108,47,13421,243,330794,8.3,55.1,50.7,2.01,0.296,0.099,0.784,0.738,7.506648145,Genuine,No significant anomalous indicators
+165,BON-07521,engagement_pod,124950,4021,910,46,6667,121,45445,5.43,54.9,31.1,0.36,0.315,0.244,0.799,0.71,7.505113568,Genuine,Multiple metrics show normal behavior
+166,BON-08332,lightly_boosted,20164,265,738,63,1567,14,27281,7.85,109.9,76.1,1.35,0.472,0.327,0.708,0.508,7.373749808,Genuine,Overall engagement and audience metrics appear consistent
+167,BON-03834,authentic_organic,338183,9935,387,55,21912,333,519298,6.58,65.6,34,1.54,0.324,0.29,0.735,0.614,7.341634612,Genuine,Engagement is consistent with follower count
+168,BON-05406,ai_persona,38099,621,814,62,1913,27,101130,5.1,70.1,61.4,2.65,0.535,0.511,0.582,0.572,7.301653286,Genuine,Normal follower-to-following ratio
+169,BON-06212,ai_persona,84009,1322,115,44,2895,52,231947,3.51,54.9,63.5,2.76,0.344,0.158,0.778,0.706,7.297888425,Genuine,Engagement pattern appears authentic
+170,BON-06625,click_farm_audience,49185,846,45,100,2256,31,11443,4.65,70.9,58.1,0.23,0.309,0.399,0.705,0.651,7.096466868,Genuine,Like-to-comment ratio appears normal
+171,BON-08794,authentic_organic,34777,3150,493,98,1809,39,36544,5.32,46.2,11,1.05,0.33,0.237,0.835,0.69,6.927711336,Genuine,View-to-follower ratio is within a reasonable range
+172,BON-03012,lightly_boosted,42049,820,41,40,2828,46,16688,6.84,60.8,51.3,0.4,0.261,0.093,0.795,0.774,6.893722459,Genuine,No abnormal follower growth detected
+173,BON-09734,lightly_boosted,122347,4387,1099,79,4111,58,128618,3.41,70.6,27.9,1.05,0.405,0.353,0.7,0.789,6.877750922,Genuine,High audience authenticity indicators
+174,BON-07415,micro_real,4745,151,577,52,600,7,7209,12.83,77.6,31.4,1.52,0.196,0.267,0.743,0.77,6.789154076,Genuine,Low audience geographic mismatch
+175,BON-05297,ai_persona,54530,1522,90,43,3589,37,22459,6.65,97,35.8,0.41,0.592,0.449,0.643,0.558,6.784539355,Genuine,Comment activity appears authentic
+176,BON-08639,lightly_boosted,53034,1666,1522,87,3938,47,125570,7.52,83.5,31.8,2.37,0.41,0.256,0.858,0.601,6.505380975,Genuine,No significant anomalous indicators
+177,BON-06477,lightly_boosted,178327,5456,347,63,8696,103,424755,4.93,84.1,32.7,2.38,0.564,0.27,0.659,0.492,6.483504554,Genuine,Multiple metrics show normal behavior
+178,BON-01787,viral_legit,69261,2466,71,31,5070,64,178796,7.41,78.3,28.1,2.58,0.477,0.24,0.882,0.557,6.394450601,Genuine,Overall engagement and audience metrics appear consistent
+179,BON-07136,bought_engagement,107237,2198,383,79,10015,90,291618,9.42,110.8,48.8,2.72,0.323,0.205,0.742,0.727,6.323182793,Genuine,Engagement is consistent with follower count
+180,BON-08853,bought_followers,225052,3218,871,53,15095,213,290114,6.8,70.6,69.9,1.29,0.335,0.432,0.636,0.663,6.302550809,Genuine,Normal follower-to-following ratio
+181,BON-05271,micro_real,1480,34,61,108,80,1,2112,5.54,61.7,43.5,1.43,0.514,0.307,0.628,0.737,5.990674252,Genuine,Engagement pattern appears authentic
+182,BON-06916,bought_followers,65748,2191,561,71,2796,34,16984,4.31,80.9,30,0.26,0.473,0.323,0.65,0.766,5.873418321,Genuine,Like-to-comment ratio appears normal
+183,BON-05437,micro_real,1531,30,198,77,83,1,3326,5.5,83.2,51,2.17,0.481,0.335,0.562,0.512,5.616214308,Genuine,View-to-follower ratio is within a reasonable range
+184,BON-06072,lightly_boosted,112477,1818,1006,51,5432,59,312626,4.88,91.2,61.9,2.78,0.45,0.165,0.686,0.69,5.588243953,Genuine,No abnormal follower growth detected
+185,BON-04867,bought_engagement,36742,963,522,23,3110,35,17341,8.56,88.8,38.2,0.47,0.317,0.312,0.802,0.591,5.331144246,Genuine,High audience authenticity indicators
+186,BON-03616,lightly_boosted,42303,999,516,64,2188,19,92658,5.22,114.4,42.3,2.19,0.325,0.269,0.558,0.567,5.209061169,Genuine,Low audience geographic mismatch
+187,BON-07279,micro_real,12203,386,792,69,1300,14,20659,10.78,88.8,31.6,1.69,0.216,0.159,0.764,0.693,5.135041129,Genuine,Comment activity appears authentic
+188,BON-09042,lightly_boosted,22021,670,82,91,1523,32,7947,7.07,46.2,32.9,0.36,0.357,0.314,0.747,0.757,5.097043611,Genuine,No significant anomalous indicators
+189,BON-00933,ai_persona,117374,4511,43,36,4813,53,149582,4.15,90.3,26,1.27,0.316,0.253,0.794,0.643,4.993749408,Genuine,Multiple metrics show normal behavior
+190,BON-09331,bought_followers,310794,5659,339,79,14639,249,571590,4.79,58.6,54.9,1.84,0.339,0.207,0.704,0.647,4.656764105,Genuine,Overall engagement and audience metrics appear consistent
+191,BON-07211,bought_followers,62732,1128,996,40,2576,33,150167,4.16,76.3,55.6,2.39,0.342,0.197,0.715,0.66,4.601001071,Genuine,Engagement is consistent with follower count
+192,BON-00325,click_farm_audience,127496,2001,99,59,5600,84,42476,4.46,65.9,63.7,0.33,0.356,0.257,0.715,0.665,4.372984708,Genuine,Normal follower-to-following ratio
+193,BON-07457,micro_real,1507,41,208,23,110,1,2533,7.44,71.5,36.8,1.68,0.484,0.308,0.755,0.58,4.158719161,Genuine,Engagement pattern appears authentic
+194,BON-07906,click_farm_audience,130239,3427,143,57,6917,111,215453,5.4,62,38,1.65,0.255,0.405,0.735,0.643,4.015506544,Genuine,Like-to-comment ratio appears normal
+195,BON-09324,authentic_organic,39237,783,40,40,3598,44,56831,9.29,81.1,50.1,1.45,0.356,0.151,0.793,0.726,3.176088697,Genuine,View-to-follower ratio is within a reasonable range
+196,BON-02936,ai_persona,177245,3539,624,51,9359,102,224924,5.34,91.2,50.1,1.27,0.457,0.284,0.808,0.752,2.426347974,Genuine,No abnormal follower growth detected
+197,BON-09398,lightly_boosted,66700,1507,313,31,3976,58,39561,6.05,68.5,44.3,0.59,0.445,0.331,0.674,0.698,2.307703834,Genuine,High audience authenticity indicators
+198,BON-04594,engagement_pod,13037,337,78,37,831,15,26277,6.49,54.8,38.7,2.02,0.294,0.215,0.762,0.64,2.208546494,Genuine,Low audience geographic mismatch
+199,BON-08117,engagement_pod,43490,964,49,67,3044,65,61584,7.15,46.5,45.1,1.42,0.334,0.183,0.785,0.724,1.558123955,Genuine,Comment activity appears authentic
+200,BON-05236,bought_engagement,21013,345,430,59,1351,17,25893,6.51,79.1,60.9,1.23,0.344,0.272,0.735,0.707,0.796269455,Genuine,High audience authenticity indicators
